@@ -1,0 +1,14 @@
+{
+  "sounds": [
+    {
+      "id": "remote-air-conditioner",
+      "title": "Air Conditioner (Download Test)",
+      "category": "Mechanical",
+      "icon": "air.conditioner.horizontal.fill",
+      "isPro": false,
+      "fileURL": "remote-air-conditioner.caf",
+      "byteSize": 51369,
+      "version": 1
+    }
+  ]
+}
